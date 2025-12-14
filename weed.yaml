@@ -1,0 +1,24 @@
+# 数据集路径
+path: /media/hipeson/9baedda4-f061-4c3e-9897-63b07862cdde/hipeson/cxl/ultralytics-yolo11-main/dataset9  # 数据集的根目录路径
+
+# 训练集和验证集目录路径
+train: /media/hipeson/9baedda4-f061-4c3e-9897-63b07862cdde/hipeson/cxl/ultralytics-yolo11-main/dataset9/train/images # 训练集图片路径
+val: /media/hipeson/9baedda4-f061-4c3e-9897-63b07862cdde/hipeson/cxl/ultralytics-yolo11-main/dataset9/val/images  # 验证集图片路径
+test: /media/hipeson/9baedda4-f061-4c3e-9897-63b07862cdde/hipeson/cxl/ultralytics-yolo11-main/dataset9/test/images  # 测试集图片路径
+
+# 类别定义
+nc: 6  # SM(0) + 6种杂草(1-6)
+names:
+  0: SMB  # 第一类 (根据需要替换)
+  1: Am  # 第二类
+  2: Por  # 第三类
+  3: Co  # 第四类
+  4: Poa  # 第五类
+  5: Eu  # 第六类
+  #6: other weed  # 第七类
+
+
+
+# 关键点配置
+kpt_shape: [1, 2]  # 每个目标1个关键点
+ignore_kpt_for: [0]  # 忽略类别0（SM）的关键点
